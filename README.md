@@ -1,4 +1,5 @@
 ## Hi there 👋
+This is Nurul Islam Chowdhury, currently a Business Undergrad student. Apart from this, I am doing dome small businesses. 
 
 <!--
 **nimahdi/nimahdi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
